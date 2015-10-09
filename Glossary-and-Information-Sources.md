@@ -1,3 +1,9 @@
+Welcome
+=======
+
+The project for this github repository is an android app called "GiftCarder" and any user (a person who registers their identity with GiftCarder through GiftCarder's registration process) can be referred to as a "GiftCarder".
+
+
 License
 =======
    
@@ -19,8 +25,14 @@ License
 Glossary
 ========
 
-The app is called "GiftCarder" and any user (a person who registers their identity with GiftCarder through GiftCarder's registration process) can be referred to as a "GiftCarder".
+User - A person who registers their identity with GiftCarder(app name) through GiftCarder's registration process.
 
-Definition for user is used from -> http://guidedlaunch.com/blog/2012/internet-user-defined/
+Active User - An active user is a registered user who uses "GiftCarder" at least once in a 30 day period.
 
+**special terminology**:
 
+GiftCarder - The name of the app, also name of the user who uses this app.
+
+Giftcardization - A trade of gift card(s) using the app "GiftCarder".
+
+Definition for user, active user is used from -> http://guidedlaunch.com/blog/2012/internet-user-defined/
