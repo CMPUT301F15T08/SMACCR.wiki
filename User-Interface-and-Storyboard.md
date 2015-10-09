@@ -1,1 +1,1 @@
-![](images/CMPUT 301 - Project Storyboard)
+[[images/CMPUT 301 - Project Storyboard.png]]
