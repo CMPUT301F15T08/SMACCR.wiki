@@ -6,4 +6,4 @@ Photographs of Items Use Cases:
 
 Trade with Friends - BorrowsMyTrades(only the last 2 user stories, the borrowing trades stuff)
 
-![](https://github.com/CMPUT301F15T08/SMACCR/blob/master/docs/TradeWithFriendsUseCases/images/BorrowsMyTrades.jpg)
+![](https://github.com/CMPUT301F15T08/SMACCR/blob/master/docs/TradeWithFriendsUseCases/images/TradeWithFriendsUseCases-page-001.jpg)
