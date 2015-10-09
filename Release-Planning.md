@@ -1,4 +1,4 @@
-***Responsibilities**
+**Responsibilities**
 
 Carin, Richard, Spencer (Sub-Group 1)
 - User Profile
@@ -10,7 +10,9 @@ Ali, Michael, Connor (Sub-Group 2)
 - Trading 
 - Notifications (accepting, declining, etc.)
 
-Deadlines
+
+**Deadlines**
+
 Oct. 16 -> UML Diagram Rough Draft
 Oct. 26 -> UML Diagram and Peer Review Hand-in
 Oct. 30 -> U.I. screens done 
