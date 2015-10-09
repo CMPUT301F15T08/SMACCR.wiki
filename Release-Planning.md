@@ -22,6 +22,7 @@ Oct. 30 -> U.I. screens done
 
 Nov. 6 -> Prototype with most offline behaviour implemented
 
+_______________________________________________________________
 
 Complete for Project Part 4 (User-stories):
 
@@ -36,6 +37,7 @@ Sub-Group 1: US03.01.01-US03.02.01 (browse friends' inventories), US10.01.01 (do
 
 Sub-Group 2: US02.02.01-US02.04.01 (friends), US09.01.01-US09.03.01 
 
+_______________________________________________________________
 
 
 Nov. 27 -> Video demonstration and presentation completed
