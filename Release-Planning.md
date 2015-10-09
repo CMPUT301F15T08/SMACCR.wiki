@@ -14,20 +14,31 @@ Ali, Michael, Connor (Sub-Group 2)
 **Deadlines**
 
 Oct. 16 -> UML Diagram Rough Draft
+
 Oct. 26 -> UML Diagram and Peer Review Hand-in
+
 Oct. 30 -> U.I. screens done 
 
 Nov. 6 -> Prototype with most offline behaviour implemented
+
 Complete for Project Part 4 (User-stories):
+
 Sub-Group 1: US01.01.01-US01.07.01 (inventory), US06.01.01-US06.04.01 (photographs), US10.02.01 (user profile)
+
 Sub-Group 2: US04.01.01-US04.09.01 (trading)
 
+
 Defer until Project Part 5 (User-Stories):
+
 Sub-Group 1: US03.01.01-US03.02.01 (browse friends' inventories), US10.01.01 (download images) 
+
 Sub-Group 2: US02.02.01-US02.04.01 (friends), US09.01.01-US09.03.01 
 
+
 Nov. 27 -> Video demonstration and presentation completed
+
 Nov. 30 -> Completed App!!!
+
 
 
 
