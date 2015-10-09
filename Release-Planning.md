@@ -30,6 +30,7 @@ Sub-Group 1: US01.01.01-US01.07.01 (inventory), US06.01.01-US06.04.01 (photograp
 
 Sub-Group 2: US04.01.01-US04.09.01 (trading)
 
+_______________________________________________________________
 
 Defer until Project Part 5 (User-Stories):
 
