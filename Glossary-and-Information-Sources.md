@@ -31,8 +31,10 @@ Active User - An active user is a registered user who uses "GiftCarder" at least
 
 **special terminology**:
 
-GiftCarder - The name of the app, also name of the user who uses this app.
+GiftCarder - The name of the app, also name of the users who uses this app.
 
 Giftcardization - A trade of gift card(s) using the app "GiftCarder".
+
+Giftcardrejection - A decline of a trade of gift card(s).
 
 Definition for user, active user is used from -> http://guidedlaunch.com/blog/2012/internet-user-defined/
