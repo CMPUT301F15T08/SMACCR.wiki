@@ -1,4 +1,4 @@
-[[images/CMPUT 301 - Project Storyboard.png]]
+[[https://github.com/CMPUT301F15T08/SMACCR/blob/master/docs/Storyboard.png]]
 
 **References:**
 
