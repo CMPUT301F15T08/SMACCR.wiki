@@ -1,7 +1,7 @@
 Welcome
 =======
 
-The project for this github repository is an android app called "GiftCarder" and any user (a person who registers their identity with GiftCarder through GiftCarder's registration process) can be referred to as a "GiftCarder".
+The project for this github repository is an android app called "GiftCarder", a place where you can trade gift cards. Any user (a person who registers their identity with GiftCarder through GiftCarder's registration process) can be referred to as a "GiftCarder".
 
 
 License
