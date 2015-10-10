@@ -8,9 +8,10 @@ https://github.com/CMPUT301F15T08/SMACCR/blob/master/testcases/InventoryTests.ja
 https://github.com/CMPUT301F15T08/SMACCR/blob/master/testcases/FriendsAndBrowseSearchInventoriesOfFriendsUseCases.java
 
 
-**Browse Search Inventories of Friends Tests (US03) **
+**Browse Search Inventories of Friends Tests (US03)**
 
 **Online Behaviour Tests (US09)**
+
 **Configuration Tests (US10)**
 
 
