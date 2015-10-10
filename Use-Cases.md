@@ -10,7 +10,7 @@ https://github.com/CMPUT301F15T08/SMACCR/blob/master/docs/UC%20FriendsAndBrowseS
 
 ___________________________________________________________________________________
 
-**Browse Search Inventories of Friends Use Cases (US03) **
+**Browse Search Inventories of Friends Use Cases (US03)**
 
 https://github.com/CMPUT301F15T08/SMACCR/blob/master/docs/UC%20Browse%20Friend's%20Inventories.docx
 
