@@ -1,4 +1,5 @@
-Use Case Number	3.1 \n
+Use Case Number	3.1
+
 Use Case Name	BrowseFriendsInventories  
 Participating Actors	User  
 Goal	Show all (public) items of all friends  
