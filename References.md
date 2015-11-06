@@ -16,3 +16,11 @@ https://www.iconfinder.com/icons/290142/business_card_cash_credit_money_payment_
 # Creative Commons (Attribution 3.0 Unported)
 W3 Creative Lab, http://creativecommons.org/licenses/by/3.0/legalcode
 
+# Email regular expression:
+Adam Duvander, http://www.webmonkey.com/2008/08/four_regular_expressions_to_check_email_addresses/, retrieved 11/02/15
+
+# Phone regular expression:
+Steven Smith, http://regexlib.com/Search.aspx?k=phone+number, retrieved 26/10/15
+
+# Modified code from on validation:
+Shahab, https://tausiq.wordpress.com/2013/01/19/android-input-field-validation/, retrieved 26/10/15
