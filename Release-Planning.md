@@ -46,10 +46,4 @@ Nov. 27 -> Video demonstration and presentation completed
 
 Nov. 30 -> Completed App!!!
 
-
-
-
-
-
-
-
+Nov. 30 onwards-> We will continue to work on our app. We will add in the other optional use cases, geolocation. This will fulfill US11.01.01, US11.02.01, US11.03.01, and US11.04.01. This will improve our app and make it more useful. We also plan on releasing our app on the google play store. This will require a lot of more server work but we are dedicated to get it on the google play store. We also plan on adding a profile picture which will really improve the app.
